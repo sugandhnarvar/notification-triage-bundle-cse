@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Write(${CLAUDE_PROJECT_DIR}/.claude/skills/*/references/exclusions.md)",
+      "Edit(${CLAUDE_PROJECT_DIR}/.claude/skills/*/references/exclusions.md)"
+    ]
+  }
+}
